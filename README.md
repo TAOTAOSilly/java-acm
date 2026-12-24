@@ -16,19 +16,19 @@
 java-acm/
   README.md
   .gitignore
-  src/Main.java                 # 本地草稿 / 测试壳（当前是 704）
-  test1.txt                     # 本地用的输入样例
   solutions/
     0704-binary-search/
       Solution.java             # LeetCode 提交版
       notes.md                  # 思路 + 踩坑 + 复杂度
 ```
 
+本地工作台（被 `.gitignore` 忽略，不推送）：`src/Main.java`、`test1.txt`。
+
 ## 约定
 
 - `solutions/题号-短名/Solution.java` 放力扣提交的 `class Solution` 版本。
 - `solutions/题号-短名/notes.md` 写 3–5 行：思路、复杂度、踩过的坑。
-- `src/Main.java` 和 `test1.txt` 是当前做题的本地草稿，每题可以接着覆盖。
+- `src/Main.java` 和 `test1.txt` 是当前做题的本地草稿，每题可以接着覆盖；它们只在本机，不推 GitHub。
 - 每做完一题，在 `README.md` 的打卡表加一行，再 `git commit`。
 
 ## 怎么加一题

@@ -7,6 +7,10 @@ out/
 *.iml
 *.class
 
+# 本地草稿（只留在本机，不进仓库）
+src/
+test1.txt
+
 ### Eclipse ###
 .apt_generated
 .classpath
