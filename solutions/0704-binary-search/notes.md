@@ -10,7 +10,7 @@
 
 ## 踩过的坑
 
-- 一开始用 `while (low != high)` 判断，单元素 / 边界时会漏检查或空转。
+- 一开始用 `while (low != high)` 判断，单元素 / 边界时会漏检查,导致high < low 但是陷入空转。
 - 区间必须真的缩小：`high = mid - 1`，`low = mid + 1`。
 - 循环结束 `low == high` 时，还要检查 `nums[low]` 是不是 `target`。
 
