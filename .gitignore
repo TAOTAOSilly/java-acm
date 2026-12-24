@@ -9,7 +9,7 @@ out/
 
 # 本地草稿（只留在本机，不进仓库）
 src/
-test1.txt
+test*.txt
 
 ### Eclipse ###
 .apt_generated
