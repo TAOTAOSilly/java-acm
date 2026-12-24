@@ -9,6 +9,7 @@
 | 日期 | 题号 | 题目 | 难度 | 状态 | 一句话思路 |
 |---|---|---|---|---|---|
 | 2026-12-24 | 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | 简单 | AC（47/47） | 闭区间 `[low, high]`；`while (low < high)` + 结束后检查 `nums[low]`；坑：单元素、区间不缩小 |
+| 2026-12-24 | 217 | [存在重复元素](https://leetcode.cn/problems/contains-duplicate/) | 简单 | AC | `HashSet` 记录见过的数；`contains` 命中就 true，否则 `add`，最后 false |
 
 ## 目录
 
