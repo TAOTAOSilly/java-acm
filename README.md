@@ -12,6 +12,12 @@
 | 2026-12-24 | 217 | [存在重复元素](https://leetcode.cn/problems/contains-duplicate/) | 简单 | AC | `HashSet` 记录见过的数；`contains` 命中就 true，否则 `add`，最后 false |
 | 2026-12-25 | 20 | [有效的括号](https://leetcode.cn/problems/valid-parentheses/) | 简单 | AC | `char[]` 手写栈，`p` 指向栈顶；左括号先 `p++` 再入栈，右括号先判空再匹配，最后看 `p == -1` |
 
+## 未 AC 的尝试（留作复盘）
+
+| 日期 | 题号 | 尝试 | 卡在哪里 |
+|---|---|---|---|
+| 2026-12-25 | 242 | [HashSet 版](solutions/0242-valid-anagram/attempts/01-hashset/Main.java) | 未 AC（力扣 56 个测试通过 50 个）：`HashSet` 只记字符有没有出现，没记出现几次；`aab` / `abb` 会误判成 `true` |
+
 ## 目录
 
 ```text
@@ -30,6 +36,7 @@ java-acm/
 
 - `solutions/题号-短名/Solution.java` 放力扣提交的 `class Solution` 版本。
 - `solutions/题号-短名/notes.md` 写 3–5 行：思路、复杂度、踩过的坑。
+- `solutions/题号-短名/attempts/` 保存未 AC 的尝试，原样留档、不记入 AC 打卡。
 - `src/Main.java` 和 `test1.txt` 是当前做题的本地草稿，每题可以接着覆盖；它们只在本机，不推 GitHub。
 - 每做完一题，在 `README.md` 的打卡表加一行，再 `git commit`。
 
