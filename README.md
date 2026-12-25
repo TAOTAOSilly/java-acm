@@ -11,13 +11,14 @@
 | 2026-12-24 | 704 | [二分查找](https://leetcode.cn/problems/binary-search/) | 简单 | AC（47/47） | 闭区间 `[low, high]`；`while (low < high)` + 结束后检查 `nums[low]`；坑：单元素、区间不缩小 |
 | 2026-12-24 | 217 | [存在重复元素](https://leetcode.cn/problems/contains-duplicate/) | 简单 | AC | `HashSet` 记录见过的数；`contains` 命中就 true，否则 `add`，最后 false |
 | 2026-12-25 | 20 | [有效的括号](https://leetcode.cn/problems/valid-parentheses/) | 简单 | AC | `char[]` 手写栈，`p` 指向栈顶；左括号先 `p++` 再入栈，右括号先判空再匹配，最后看 `p == -1` |
+| 2026-12-25 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | 简单 | AC（56/56） | `HashMap` 给 `s` 的字符计数、遍历 `t` 减一，最后 `values()` 全为 0；坑：`HashSet` 只记有无，不能处理次数 |
 
 ## 尝试记录（留作复盘）
 
 | 日期 | 题号 | 尝试 | 结果 / 说明 |
 |---|---|---|---|
 | 2026-12-25 | 242 | [HashSet 版](solutions/0242-valid-anagram/attempts/01-hashset/Main.java) | 未 AC（力扣 56 个测试通过 50 个）：`HashSet` 只记字符有没有出现，没记出现几次；`aab` / `abb` 会误判成 `true` |
-| 2026-12-25 | 242 | [HashMap 计数版（草稿）](solutions/0242-valid-anagram/attempts/02-hashmap/Main.java) | 已补上计数和 `map.values()` 检查；仅本地留档，尚未记录 AC，不计入打卡 |
+| 2026-12-25 | 242 | [HashMap 计数版（草稿）](solutions/0242-valid-anagram/attempts/02-hashmap/Main.java) | 已补上计数和 `map.values()` 检查；后来力扣提交通过（56/56），正式 AC 版见本题 `Solution.java` |
 
 ## 目录
 
