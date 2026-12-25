@@ -12,11 +12,12 @@
 | 2026-12-24 | 217 | [存在重复元素](https://leetcode.cn/problems/contains-duplicate/) | 简单 | AC | `HashSet` 记录见过的数；`contains` 命中就 true，否则 `add`，最后 false |
 | 2026-12-25 | 20 | [有效的括号](https://leetcode.cn/problems/valid-parentheses/) | 简单 | AC | `char[]` 手写栈，`p` 指向栈顶；左括号先 `p++` 再入栈，右括号先判空再匹配，最后看 `p == -1` |
 
-## 未 AC 的尝试（留作复盘）
+## 尝试记录（留作复盘）
 
-| 日期 | 题号 | 尝试 | 卡在哪里 |
+| 日期 | 题号 | 尝试 | 结果 / 说明 |
 |---|---|---|---|
 | 2026-12-25 | 242 | [HashSet 版](solutions/0242-valid-anagram/attempts/01-hashset/Main.java) | 未 AC（力扣 56 个测试通过 50 个）：`HashSet` 只记字符有没有出现，没记出现几次；`aab` / `abb` 会误判成 `true` |
+| 2026-12-25 | 242 | [HashMap 计数版（草稿）](solutions/0242-valid-anagram/attempts/02-hashmap/Main.java) | 已补上计数和 `map.values()` 检查；仅本地留档，尚未记录 AC，不计入打卡 |
 
 ## 目录
 
