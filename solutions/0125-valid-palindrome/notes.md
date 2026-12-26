@@ -23,4 +23,4 @@
 
 ## 进阶双指针版本
 
-后来把进阶思路也写了出来，原样收录在 [optimized/Solution.java](optimized/Solution.java)，说明见 [optimized/notes.md](optimized/notes.md)。它不开新数组，左右指针跳过非字母数字并做小写比较，额外空间 `O(1)`；本地样例和边界通过，不改变上面力扣 AC 的主解记录。
+后来把进阶思路也写了出来，原样收录在 [optimized/Solution.java](optimized/Solution.java)，说明见 [optimized/notes.md](optimized/notes.md)。它不开新数组，左右指针跳过非字母数字并做小写比较，额外空间 `O(1)`；本地样例和边界通过，之后这份双指针版也在力扣提交通过（AC）。

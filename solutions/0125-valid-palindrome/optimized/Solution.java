@@ -1,7 +1,7 @@
 /**
  * 125. 验证回文串 · 进阶双指针版（O(1) 额外空间）
  * https://leetcode.cn/problems/valid-palindrome/
- * 2026-12-26 · 本地验证通过；原 AC 版见 ../Solution.java
+ * 2026-12-26 · AC（力扣提交通过）；原 AC 版见 ../Solution.java
  */
 public class Solution {
     public boolean isPalindrome(String s) {
