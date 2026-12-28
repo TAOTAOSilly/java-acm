@@ -13,7 +13,7 @@
 | 2026-12-25 | 20 | [有效的括号](https://leetcode.cn/problems/valid-parentheses/) | 简单 | AC | `char[]` 手写栈，`p` 指向栈顶；左括号先 `p++` 再入栈，右括号先判空再匹配，最后看 `p == -1` |
 | 2026-12-25 | 242 | [有效的字母异位词](https://leetcode.cn/problems/valid-anagram/) | 简单 | AC（56/56） | `HashMap` 给 `s` 的字符计数、遍历 `t` 减一，最后 `values()` 全为 0；坑：`HashSet` 只记有无，不能处理次数 |
 | 2026-12-26 | 125 | [验证回文串](https://leetcode.cn/problems/valid-palindrome/) | 简单 | AC（两版） | 原版用 `char[]` 筛选并转小写，首尾比较（`O(n)` 时间、`O(n)` 空间）；双指针进阶版也 AC，跳过非字母数字再比较，额外空间 `O(1)` |
-| 2026-12-26 | 415 | [字符串相加](https://leetcode.cn/problems/add-strings/) | 简单 | AC（317/317） | 主解用 `char[]` 从个位往高位存，`carry` 进位，反转并只返回前 `p` 位；复习时另写了 `StringBuilder` 变体（见本题 `builder/`） |
+| 2026-12-26 | 415 | [字符串相加](https://leetcode.cn/problems/add-strings/) | 简单 | AC（主解 + builder 版） | 主解用 `char[]` 从个位往高位存，`carry` 进位，反转并只返回前 `p` 位；复习时另写的 `StringBuilder` 变体也 AC |
 
 ## 尝试记录（留作复盘）
 

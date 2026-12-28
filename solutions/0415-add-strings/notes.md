@@ -29,4 +29,4 @@
 
 ## StringBuilder 变体
 
-复习时又用 `StringBuilder` 重写了一份，放在 [builder/Solution.java](builder/Solution.java)，说明见 [builder/notes.md](builder/notes.md)。它省去了固定数组容量和手动反转，但同样要处理两边的剩余位和最后的进位；本地验证通过，不改变上面主解的 AC 记录。
+复习时又用 `StringBuilder` 重写了一份，放在 [builder/Solution.java](builder/Solution.java)，说明见 [builder/notes.md](builder/notes.md)。它省去了固定数组容量和手动反转，但同样要处理两边的剩余位和最后的进位；本地验证通过，之后这份 builder 版也在力扣提交通过（AC）。

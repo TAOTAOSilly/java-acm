@@ -1,7 +1,7 @@
 /**
  * 415. 字符串相加 · StringBuilder 变体
  * https://leetcode.cn/problems/add-strings/
- * 2026-12-28 · 本地验证通过；主 AC 解见 ../Solution.java
+ * 2026-12-28 · AC（力扣提交通过）；主 AC 解见 ../Solution.java
  */
 public class Solution {
     public String addStrings(String num1, String num2) {
