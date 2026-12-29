@@ -21,6 +21,8 @@
 
 ## 统一写法
 
+这份统一写法后来也在力扣提交通过（AC），完整文件在 [unified/Solution.java](unified/Solution.java)，说明见 [unified/notes.md](unified/notes.md)。
+
 ```java
 public ListNode reverseList(ListNode head) {
     ListNode prev = null;
