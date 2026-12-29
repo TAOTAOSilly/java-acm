@@ -15,6 +15,7 @@
 | 2026-12-26 | 125 | [验证回文串](https://leetcode.cn/problems/valid-palindrome/) | 简单 | AC（两版） | 原版用 `char[]` 筛选并转小写，首尾比较（`O(n)` 时间、`O(n)` 空间）；双指针进阶版也 AC，跳过非字母数字再比较，额外空间 `O(1)` |
 | 2026-12-26 | 415 | [字符串相加](https://leetcode.cn/problems/add-strings/) | 简单 | AC（主解 + builder 版） | 主解用 `char[]` 从个位往高位存，`carry` 进位，反转并只返回前 `p` 位；复习时另写的 `StringBuilder` 变体也 AC |
 | 2026-12-28 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | 简单 | AC | `HashMap<Integer,Integer>` 记“数 → 下标”，对每个 `nums[i]` 先查 `target - nums[i]` 再存入；时间 `O(n)`、空间 `O(n)` |
+| 2026-12-29 | 206 | [反转链表](https://leetcode.cn/problems/reverse-linked-list/) | 简单 | AC | 改 `next` 前先备份，逐个把箭头反接；坑：空链表要先判，逻辑或双竖线会短路、单竖线不会，条件顺序不能反 |
 
 ## 尝试记录（留作复盘）
 
