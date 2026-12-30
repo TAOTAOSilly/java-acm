@@ -19,7 +19,7 @@
 
 - 空链表、单节点时循环和返回都能统一处理，不需要额外 `if`。
 - 跳过末尾重复节点时一定要 `tail.next = null`，不然最后保留的节点仍连着被跳过的节点。
-- 这题链表已经有序，其实可以不用 `HashSet`：只用 `cur`，相同就 `cur.next = cur.next.next`，不同就 `cur = cur.next`，额外空间 `O(1)`。这个更优写法等当前 AC 版归档后再单独尝试。
+- 这题链表已经有序，其实可以不用 `HashSet`：只用 `cur`，相同就 `cur.next = cur.next.next`，不同就 `cur = cur.next`，额外空间 `O(1)`。这个更优写法已经收录在 [optimized/Solution.java](optimized/Solution.java)（本地验证通过）。
 
 ## 复杂度
 
