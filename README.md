@@ -30,6 +30,10 @@
 - [templates/Main.java](templates/Main.java)：`BufferedReader` + `StringTokenizer` 快读骨架。
 - [templates/README.md](templates/README.md)：什么时候用 `Scanner`、什么时候快读，以及 `ArrayList` / `HashMap` / `HashSet` / `StringBuilder` 的常用操作。
 
+## 重点错题
+
+- [重点错题本](重点错题.md)：21 合并两个有序链表，2026-12-30 加入，待用 `dummy + tail` 重做。
+
 ## 目录
 
 ```text
