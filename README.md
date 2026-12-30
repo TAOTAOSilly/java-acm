@@ -23,6 +23,7 @@
 |---|---|---|---|
 | 2026-12-25 | 242 | [HashSet 版](solutions/0242-valid-anagram/attempts/01-hashset/Main.java) | 未 AC（力扣 56 个测试通过 50 个）：`HashSet` 只记字符有没有出现，没记出现几次；`aab` / `abb` 会误判成 `true` |
 | 2026-12-25 | 242 | [HashMap 计数版（草稿）](solutions/0242-valid-anagram/attempts/02-hashmap/Main.java) | 已补上计数和 `map.values()` 检查；后来力扣提交通过（56/56），正式 AC 版见本题 `Solution.java` |
+| 2026-12-30 | 21 | [首次草稿](solutions/0021-merge-two-sorted-lists/attempts/01-first-draft/Main.java) | 用户自述已发现问题，要求原样留档；待独立修正 |
 
 ## Java ACM 模板
 
