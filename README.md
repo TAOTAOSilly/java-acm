@@ -18,6 +18,7 @@
 | 2026-12-29 | 206 | [反转链表](https://leetcode.cn/problems/reverse-linked-list/) | 简单 | AC（两版） | 原版逐个反接；统一版用 `prev / cur / next` 四步循环，也 AC；坑：改 `next` 前先备份，判空顺序不能反 |
 | 2026-12-30 | 83 | [删除排序链表中的重复元素](https://leetcode.cn/problems/remove-duplicates-from-sorted-list/) | 简单 | AC | 主解用哨兵 + `HashSet` 去重；利用有序性可只比较相邻节点，`O(1)` 额外空间版已收在 `optimized/`（本地验证） |
 | 2026-12-31 | 141 | [环形链表](https://leetcode.cn/problems/linked-list-cycle/) | 简单 | AC（两版） | 原版用 `HashSet<ListNode>` 记录走过的节点引用；快慢指针版也 AC，`slow` 一步、`fast` 两步，有环必相遇，额外空间 `O(1)` |
+| 2027-01-01 | 876 | [链表的中间结点](https://leetcode.cn/problems/middle-of-the-linked-list/) | 简单 | AC | 快慢指针：`slow` 走 1 步、`fast` 走 2 步；偶数长度返回第二个中间结点；时间 `O(n)`、额外空间 `O(1)` |
 
 ## 尝试记录（留作复盘）
 
