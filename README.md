@@ -20,6 +20,7 @@
 | 2026-12-31 | 141 | [环形链表](https://leetcode.cn/problems/linked-list-cycle/) | 简单 | AC（两版） | 原版用 `HashSet<ListNode>` 记录走过的节点引用；快慢指针版也 AC，`slow` 一步、`fast` 两步，有环必相遇，额外空间 `O(1)` |
 | 2027-01-01 | 876 | [链表的中间结点](https://leetcode.cn/problems/middle-of-the-linked-list/) | 简单 | AC | 快慢指针：`slow` 走 1 步、`fast` 走 2 步；偶数长度返回第二个中间结点；时间 `O(n)`、额外空间 `O(1)` |
 | 2027-01-01 | 234 | [回文链表](https://leetcode.cn/problems/palindrome-linked-list/) | 简单 | AC（两版） | 主解：快慢指针找中点 → 反转右半 → 左右比较；另一版边找中点边反转左半，少一趟；均 `O(n)` 时间、`O(1)` 额外空间 |
+| 2027-01-02 | 144 | [二叉树的前序遍历](https://leetcode.cn/problems/binary-tree-preorder-traversal/) | 简单 | AC（递归版） | 辅助函数共享一个 `List`，按“根 → 左 → 右”收集；坑：把 `add` 放到左递归后变成了中序遍历 |
 
 ## 尝试记录（留作复盘）
 
